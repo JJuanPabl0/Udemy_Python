@@ -1,12 +1,25 @@
-"""contador = 10
+# -------------------------------------------------------------# 
+# Recaptulação do Funcionamento do While
 
-while contador > 0:
+"""
+O que acontece aqui?
+
+2. contador começa em 1
+3. O Python pergunta: 1 <= 5? ✅
+4. Imprime 1
+5. Soma +1 no contador
+6. Repete até chegar em 5
+
+contador = 1                                
+while contador > 10:
     print(contador)
-    contador -= 1
+    contador += 1
 
-print('Feliz aniversário!')    """
+print('Feliz aniversário!')    
+"""
 
 # -------------------------------------------------------------# 
+# Verificação de Senha
 
 """senha_correta = 'python123'
 tentativa = ''
@@ -19,15 +32,17 @@ while tentativa != senha_correta:
         print("Senha incorreta! Por favor, tente novamente.")
 
 
-print('Senha Correta! Acesso Permitido.')
+print('Acesso liberado!')
 """
 
-senha_correta2 = str('juanzin123')
-tentativa = ''
+# -------------------------------------------------------------# 
+# Usando break (parar o while)
 
-while tentativa != senha_correta2:
-    tentativa = str(input("Digite a senha: "))
-    if tentativa != senha_correta2:
-        print("Senha Incorreta! Tente novamente.")
+while True:
+    opcao = input("Digite 'sair' para parar: ")
 
-print("Senha correta! ")
+    if opcao == 'sair':
+        print('Erro')
+
+print("Programa finalizado")
+
