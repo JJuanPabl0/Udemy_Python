@@ -3,8 +3,11 @@
 
 # Como fazemos isso? Usando IF e Else, estrutura de decisão
 # Exemplo:
-
-senha = int(input("Escolha uma senha: "))
+try:
+    senha = int(input("Escolha uma senha: "))
+except ValueError:
+    print("É necessario que seja um número e não uma letra!")
+    senha_2 = int(input("Escolha uma senha: "))
 
 verific = int(input("Qual a senha? "))
 
