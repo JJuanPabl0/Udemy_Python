@@ -21,7 +21,8 @@ print('Feliz aniversário!')
 # -------------------------------------------------------------# 
 # Verificação de Senha
 
-"""senha_correta = 'python123'
+
+senha_correta = 'python123'
 tentativa = ''
 
 print('Bem vindo! Por favor, digite sua senha.')
@@ -33,16 +34,17 @@ while tentativa != senha_correta:
 
 
 print('Acesso liberado!')
-"""
+
 
 # -------------------------------------------------------------# 
 # Usando break (parar o while)
 
+"""
 while True:
     opcao = input("Digite 'sair' para parar: ")
 
     if opcao == 'sair':
-        print('Erro')
+        break
 
 print("Programa finalizado")
-
+"""
